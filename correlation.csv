@@ -1,0 +1,6 @@
+,Supplier_Lead_Time,Inventory_Levels,Order_Frequency,Delivery_Performance,Cost_Per_Unit
+Supplier_Lead_Time,1,,,,
+Inventory_Levels,0.324311223,1,,,
+Order_Frequency,-0.874473434,-0.203025768,1,,
+Delivery_Performance,-0.902841816,-0.33477525,0.767084804,1,
+Cost_Per_Unit,0.967969518,0.301721106,-0.856641526,-0.908816229,1
